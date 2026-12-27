@@ -24,7 +24,7 @@ import progress
 import progress as prog_module
 import quiz
 import recommendation
-import resources
+
 
 # ─────────────────────────────────────────────────────────────────
 # PAGE CONFIG  (must be the very first Streamlit call)
