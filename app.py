@@ -609,7 +609,10 @@ def render_dashboard() -> None:
                 i_score = s_prog.get("intermediate_score", 0)
 
                 active_tier_for_card = target_tier if target_tier else cur_lvl
-                concepts_preview = resources.get_concepts(sub_name, active_tier_for_card)
+                try:
+                  concepts_preview = resources.get_concepts(sub_name, active_tier_for_card)
+                except NameError:
+                    concepts_preview = []
 
                 # Determine status tag for this tier
                 if active_tier_for_card == "Beginner":
