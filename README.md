@@ -1,6 +1,6 @@
 # Personalized Learning Recommendation System (EduPath AI)
 
-# 3Rd-Year Engineering Project • Python + Streamlit + JSON Architecture**  
+# 2nd-Year Engineering Project • Python + Streamlit + JSON Architecture  
 > An adaptive, explainable educational recommendation platform that personalizes learning roadmaps based on career goals, interests, quiz performance, and prerequisite mastery.
 
 ---
