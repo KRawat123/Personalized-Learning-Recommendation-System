@@ -1,0 +1,67 @@
+{
+  "students": {
+    "kratika rawat": {
+      "name": "kratika rawat",
+      "career_goal": "AI Engineer",
+      "interests": [
+        "Python"
+      ],
+      "progress": {
+        "Python": {
+          "level": "Beginner",
+          "basic_score": 0,
+          "intermediate_score": 0,
+          "advanced_score": 0,
+          "last_attempt": {
+            "level": "Beginner",
+            "score": 0.0,
+            "passed": false,
+            "date": "2026-11-16",
+            "weak_topics": [
+              "Data Types",
+              "Operators & Types",
+              "Functions",
+              "Loops",
+              "Lists"
+            ]
+          }
+        }
+      },
+      "points": 50,
+      "badges": [],
+      "streak": 1,
+      "last_learning_date": "2026-11-16",
+      "completed_resources": [],
+      "completed_projects": [],
+      "awarded_milestones": [],
+      "attempt_history": [
+        {
+          "subject": "Python",
+          "level": "Beginner",
+          "score": 0.0,
+          "passed": false,
+          "unlocked": false,
+          "points_earned": 50,
+          "date": "2026-11-16"
+        }
+      ]
+    },
+    "akshu": {
+      "name": "akshu",
+      "career_goal": "Data Scientist",
+      "interests": [
+        "Java"
+      ],
+      "progress": {},
+      "points": 0,
+      "badges": [],
+      "streak": 1,
+      "last_learning_date": "2026-12-27",
+      "completed_resources": [],
+      "completed_projects": [],
+      "awarded_milestones": [],
+      "attempt_history": []
+    }
+  },
+  "active_student": "akshu"
+}
