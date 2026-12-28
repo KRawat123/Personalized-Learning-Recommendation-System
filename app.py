@@ -884,7 +884,7 @@ def render_dashboard() -> None:
 
         st.session_state.resource_subject = res_subj
         st.session_state.resource_level   = res_lvl
-         if "resources" in globals():
+        if "resources" in globals():
           try:
               concepts = resources.get_concepts(res_subj, res_lvl)
           except NameError:
