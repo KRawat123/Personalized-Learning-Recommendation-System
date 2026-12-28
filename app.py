@@ -882,8 +882,10 @@ def render_dashboard() -> None:
 
         st.session_state.resource_subject = res_subj
         st.session_state.resource_level   = res_lvl
-
-        concepts      = resources.get_concepts(res_subj, res_lvl)
+        try:
+          concepts      = resources.get_concepts(res_subj, res_lvl)
+        except NameError:
+          concepts = []
         videos        = resources.get_videos(res_subj, res_lvl)
         notes         = resources.get_notes(res_subj, res_lvl)
         project_desc  = resources.get_project(res_subj, res_lvl)
