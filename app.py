@@ -892,7 +892,7 @@ def render_dashboard() -> None:
           videos = resources.get_videos(res_subj, res_lvl) if hasattr(resources, "get_videos") else []
           notes = resources.get_notes(res_subj, res_lvl) if hasattr(resources, "get_notes") else []
           project_desc = resources.get_project(res_subj, res_lvl) if hasattr(resources, "get_project") else ""
-         else:
+        else:
             concepts = []
             videos = []
             notes = []
