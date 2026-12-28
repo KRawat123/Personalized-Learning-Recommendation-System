@@ -434,6 +434,8 @@ def render_mobile_registration_screen() -> None:
 # SCREEN 2 — ADAPTIVE LEARNING DASHBOARD
 # (Accessible only after registration / sign-in)
 # ─────────────────────────────────────────────────────────────────
+def _fallback_get_videos(subject, level):
+  return []
 def render_dashboard() -> None:
     """Render the full personalized dashboard for the registered student."""
     # Ensure active student is loaded safely
@@ -882,13 +884,19 @@ def render_dashboard() -> None:
 
         st.session_state.resource_subject = res_subj
         st.session_state.resource_level   = res_lvl
+       if "resources" in globals():
         try:
-          concepts      = resources.get_concepts(res_subj, res_lvl)
+            concepts = resources.get_concepts(res_subj, res_lvl)
         except NameError:
+            concepts = []
+        videos = resources.get_videos(res_subj, res_lvl) if hasattr(resources, "get_videos") else []
+        notes = resources.get_notes(res_subj, res_lvl) if hasattr(resources, "get_notes") else []
+        project_desc = resources.get_project(res_subj, res_lvl) if hasattr(resources, "get_project") else ""
+       else:
           concepts = []
-        videos        = resources.get_videos(res_subj, res_lvl)
-        notes         = resources.get_notes(res_subj, res_lvl)
-        project_desc  = resources.get_project(res_subj, res_lvl)
+          videos = []
+          notes = []
+          project_desc = ""
 
         sub_t1, sub_t2, sub_t3, sub_t4, sub_t5 = st.tabs([
             "🔑 Key Concepts",
